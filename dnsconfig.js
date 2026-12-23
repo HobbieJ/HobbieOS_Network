@@ -39,6 +39,13 @@ D('hobbie.dev',
     CF_SINGLE_REDIRECT('request-to-seerr', 301,
     'http.host eq "request.hobbie.dev"',
     'concat("https://seerr.hobbie.dev", http.request.uri.path)'),
+    // Wizarr
+    CNAME('wizarr', '15eb63ed-beec-4278-a9c0-bce0165b82ef.cfargotunnel.com.', CF_PROXY_ON),
+    CNAME('setup', '15eb63ed-beec-4278-a9c0-bce0165b82ef.cfargotunnel.com.', CF_PROXY_ON),
+    // Redirect 'setup' to 'wizarr'
+    CF_SINGLE_REDIRECT('setup-to-wizarr', 301,
+    'http.host eq "setup.hobbie.dev"',
+    'concat("https://wizarr.hobbie.dev", http.request.uri.path)'),
     // Pangolin Hosting
     // Pangolin Dashboard
     A('secure', '138.68.224.164', CF_PROXY_OFF),
