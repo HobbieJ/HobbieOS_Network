@@ -50,6 +50,9 @@ D('hobbie.dev',
     // Audiobookshelf
     A('audiobooks', '138.68.224.164', CF_PROXY_OFF),
     AAAA('audiobooks', '2604:a880:2:d1:0:1:d941:3001', CF_PROXY_OFF),
+    // Kavita
+    A('books', '138.68.224.164', CF_PROXY_OFF),
+    AAAA('books', '2604:a880:2:d1:0:1:d941:3001', CF_PROXY_OFF),
     // Tailscale Hosting
     // Homebridge
     A('hb', '100.121.229.72', CF_PROXY_OFF),
