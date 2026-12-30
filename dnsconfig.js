@@ -46,10 +46,7 @@ D('hobbie.dev',
     CF_SINGLE_REDIRECT('setup-to-wizarr', 301,
     'http.host eq "setup.hobbie.dev"',
     'concat("https://wizarr.hobbie.dev", http.request.uri.path)'),
-    // Pangolin Hosting
-    // Pangolin Dashboard
-    A('secure', '138.68.224.164', CF_PROXY_OFF),
-    AAAA('secure', '2604:a880:2:d1:0:1:d941:3001', CF_PROXY_OFF),
+    // Droplet Hosting
     // Audiobookshelf
     A('audiobooks', '138.68.224.164', CF_PROXY_OFF),
     AAAA('audiobooks', '2604:a880:2:d1:0:1:d941:3001', CF_PROXY_OFF),
